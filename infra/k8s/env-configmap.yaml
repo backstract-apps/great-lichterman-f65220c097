@@ -1,0 +1,29 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: env-configmap-coll-00007adfc0084b44a13a47f7bb684716-deployment-e9393b19-bbd0-4db8-ae6a-6a9203577c48
+  namespace: apps-dev
+data:
+    AUTH_P_EXISTING_DB: "True"
+    AUTH_P_TABLE_NAME: "users"
+    AUTH_P_TABLE_OPTION: "email"
+    AUTH_P_IDENTITY_KEY: "email"
+    AUTH_P_PASSWORD_KEY: "password"
+    AUTH_P_ENCRYPTION: "HS256"
+    AUTH_P_SECRET_KEY: "asdfghjkl;jhgfytretdyfghjkmfghjgjfhg"
+    AUTH_P_TOKEN_EXPIRY: "0"
+    AUTH_P_ENABLED_METHODS: "PASS,SSO_GOOGLE,PASS_2FA_EMAIL,OTP_EMAIL_SMTP"
+    RATE_LIMITER_CAPACITY: "2000"
+    RATE_LIMITER_REFILL_RATE: "600"
+    RATE_LIMITER_EXEMPTED_PATH: "POST/platform_auth_package/mayson/auth/2fa/email/verify,POST/platform_auth_package/mayson/auth/otp/email/verify,GET/parking_lots/,GET/parking_lots/lot_id/,GET/vehicles/,GET/vehicles/vehicle_id/,GET/platform_auth_package/mayson/sso/auth/me,POST/platform_auth_package/mayson/auth/otp/email/login,GET/platform_auth_package/mayson/sso/auth/login/google,GET/parking_records/,GET/parking_records/record_id/,POST/parking_records/,PUT/parking_records/record_id/,DELETE/parking_records/record_id/,POST/parking_lots/,PUT/parking_lots/lot_id/,DELETE/parking_lots/lot_id/,GET/platform_auth_package/mayson/sso/auth/callback/,POST/platform_auth_package/mayson/auth/2fa/email/register,GET/parking_slots/,GET/parking_slots/slot_id/,POST/parking_slots/,PUT/parking_slots/slot_id/,DELETE/parking_slots/slot_id/,GET/users/,GET/users/id/,POST/users/,PUT/users/id/,DELETE/users/id/,POST/vehicles/,PUT/vehicles/vehicle_id/,DELETE/vehicles/vehicle_id/,POST/platform_auth_package/mayson/auth/2fa/email/login"
+    REQUEST_ID_TYPE: "uuid"
+    REQUEST_ID_HEADER_NAME: "X-Request-ID"
+    REQUEST_ID_CUSTOM_PROFILE: '{"prefix":"","suffix":"","format":"uuid"}'
+    REQUEST_LOG_METHOD: "True"
+    REQUEST_LOG_STATUS: "True"
+    REQUEST_LOG_HEADERS: "True"
+    REQUEST_LOG_BODY: "True"
+    REQUEST_LOG_URL: "True"
+    REQUEST_LOG_RESPONSE_TIME: "True"
+    REQUEST_LOG_QUERY_PARAMS: "True"
+    REQUEST_LOG_FORMAT: "Color"

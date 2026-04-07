@@ -1,0 +1,24 @@
+kind: HTTPScaledObject
+apiVersion: http.keda.sh/v1alpha1
+metadata:
+  name: great-lichterman-f65220c097-scaler
+  namespace: apps-dev
+spec:
+  hosts:
+    - cc1fbde45ead-in-south-01.mayson.dev
+  pathPrefixes:
+    - /us-west-2-backstractelb-469d89-coll-00007adfc0084b44a13a47f7bb684716/ # e.g. /infallible-naveen-... great-lichterman-f65220c097/
+  scaleTargetRef:
+    name: great-lichterman-f65220c097-depl
+    kind: Deployment
+    apiVersion: apps/v1
+    service: great-lichterman-f65220c097-srv # e.g. coll-8a2a...-srv
+    port: 80
+  replicas:
+    min: 0
+    max: 10
+  scaledownPeriod: 604800 #inseconds
+  scalingMetric:
+    requestRate:
+      targetValue: 100
+      window: 1m

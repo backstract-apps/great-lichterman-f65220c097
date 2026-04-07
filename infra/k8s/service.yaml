@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: great-lichterman-f65220c097-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: great-lichterman-f65220c097
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
